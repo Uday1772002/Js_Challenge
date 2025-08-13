@@ -1,0 +1,8 @@
+/node_modules
+
+# VS Code editor-specific files
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
